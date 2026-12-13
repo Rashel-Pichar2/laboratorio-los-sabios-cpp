@@ -16,5 +16,5 @@ El laboratorio de informatica del **Centro Educativo Los Sabios** controla sus c
 ## Salida y capturas de pantalla
 El programa muestra mensajes claros de confirmacion o error en consola y permite consultar todos los equipos registrados y su estado actual.
 
-- Captura 1 (Inventario / listado de equipos): `![Captura 1](captura1.png)`
-- Captura 2 (Validacion de error / estado del equipo): `![Captura 2](captura2.png)`
+- Captura 1 (Inventario / listado de equipos): ![Captura 1](captura1.png)
+- Captura 2 (Validacion de error / estado del equipo): ![Captura 2](captura2.png)
